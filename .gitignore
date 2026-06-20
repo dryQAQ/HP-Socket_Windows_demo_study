@@ -1,0 +1,52 @@
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.pch
+*.ipch
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+Build/
+
+# HP-Socket library files (keep source, ignore build outputs)
+# lib/*.ilk
+# lib/*.pdb
+# lib/*.exp
+
+# Temporary files
+*.tmp
+*.log
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# Other
+*.bak
+*.old
